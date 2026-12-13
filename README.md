@@ -11,8 +11,10 @@ index.html      the page
 css/style.css   styles
 js/main.js      copy-to-clipboard for color swatches, section index highlight
 img/            logo, link-preview image, LEMON MILK font samples
+fonts/          self-hosted Inter and JetBrains Mono (latin subset, woff2)
 favicon.ico
 CNAME           custom domain (ci.buddyworks.wtf) for GitHub Pages
+.nojekyll       tells GitHub Pages to skip the Jekyll build
 ```
 
 Plain HTML, CSS and JavaScript. There is no build step and no dependencies.
